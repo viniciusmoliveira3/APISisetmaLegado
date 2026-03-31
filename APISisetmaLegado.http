@@ -1,0 +1,6 @@
+@APISisetmaLegado_HostAddress = http://localhost:5232
+
+GET {{APISisetmaLegado_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
